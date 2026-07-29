@@ -61,8 +61,3 @@ header nav ul {
 	position: absolute;
 	white-space: nowrap;
 }
-
-th code {
-	background: transparent;
-	border-color: currentColor;
-}
