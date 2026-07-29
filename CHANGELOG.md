@@ -22,6 +22,10 @@
 
 ## HEAD
 
+- Dependencies
+    - Update the core player marquee dependency, `remarqueeble`, to v0.7.0.
+    - Update the docs styling dependency, `@remino/directive`, to v5.3.7.
+
 ## v0.8.1
 
 - Library
