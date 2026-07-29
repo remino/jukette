@@ -3,6 +3,7 @@
 <!-- mtoc-start -->
 
 - [HEAD](#head)
+- [v0.9.0](#v090)
 - [v0.8.1](#v081)
 - [v0.8.0](#v080)
 - [v0.7.1](#v071)
@@ -21,6 +22,8 @@
 <!-- mtoc-end -->
 
 ## HEAD
+
+## v0.9.0
 
 - Dependencies
     - Update the core player marquee dependency, `remarqueeble`, to v0.7.0.
