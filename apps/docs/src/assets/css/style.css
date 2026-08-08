@@ -49,6 +49,12 @@ header nav ul {
 	}
 }
 
+header > hgroup > h1 > a::before {
+	content: '⏯︎';
+	display: inline;
+	margin-right: 0.5rem;
+}
+
 .sr-only {
 	block-size: 1px;
 	border: 0;
