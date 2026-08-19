@@ -1,7 +1,0 @@
-{
-	"compilerOptions": {
-		"moduleResolution": "bundler",
-		"target": "ES2022",
-		"useDefineForClassFields": true
-	}
-}
